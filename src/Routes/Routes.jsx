@@ -14,7 +14,6 @@ const CategoryDetails = lazy(() => import('../Pages/CategoryDetails'))
 const Customers = lazy(() => import('../Pages/Customers'))
 const Staff = lazy(() => import('../Pages/Staff'))
 const Category = lazy(() => import('../Pages/Category'))
-const PayOnShop = lazy(() => import('../Pages/PayOnShop'))
 const Transaction = lazy(() => import('../Pages/Transaction'))
 const TermsConditions = lazy(() => import('../Pages/TermsConditions'))
 const PrivacyPolicy = lazy(() => import('../Pages/PrivacyPolicy'))
@@ -59,7 +58,6 @@ const router = createBrowserRouter([
       { path: 'customers', element: <Customers /> },
       { path: 'staff', element: <Staff /> },
       { path: 'categories', element: <Category /> },
-      { path: 'pay-on-shop', element: <PayOnShop /> },
       { path: 'transaction', element: <Transaction /> },
       { path: 'legal/terms-conditions', element: <TermsConditions /> },
       { path: 'legal/privacy-policy', element: <PrivacyPolicy /> },

@@ -31,7 +31,6 @@ export const NAV_SECTIONS = [
   {
     label: 'Finance',
     items: [
-      { name: 'Pay on Shop', to: '/pay-on-shop', icon: HiOutlineBanknotes },
       { name: 'Transactions', to: '/transaction', icon: HiOutlineArrowsRightLeft },
     ],
   },
